@@ -1,0 +1,31 @@
+# Core LangChain packages
+langchain>=0.2.7
+langchain-community>=0.2.6
+langchain-core>=0.2.7
+langchain-text-splitters>=0.2.2
+
+# Vector store
+faiss-cpu>=1.8.0.post1
+
+# Embeddings
+sentence-transformers>=2.7.0
+
+# LLM providers
+openai>=1.40.0
+langchain-openai>=0.1.22
+# Local LLM (Ollama) via LangChain community
+ollama>=0.3.0
+
+# Document loaders
+pymupdf>=1.24.7           # PyMuPDF for PDFs
+python-docx>=1.1.2        # For Word documents
+unstructured>=0.15.10     # For email loading
+extract-msg>=0.48.11      # Optional: .msg support for emails
+
+# Utilities
+tqdm>=4.66.4
+python-dotenv>=1.0.1
+
+# Runtime JSON and data
+orjson>=3.10.6
+
